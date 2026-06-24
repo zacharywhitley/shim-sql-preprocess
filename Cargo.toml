@@ -9,6 +9,11 @@ license = "Apache-2.0"
 shim-bridge-codegen-core = { path = "../shim-bridge-codegen-core" }
 sqlparser = { version = "0.53", features = ["visitor"] }
 anyhow = "1"
+clap = { version = "4", features = ["derive"] }
 
 [dev-dependencies]
 rusqlite = { version = "0.32", features = ["bundled"] }
+
+[[bin]]
+name = "shim-sql-preprocess"
+path = "src/bin/shim-sql-preprocess.rs"
