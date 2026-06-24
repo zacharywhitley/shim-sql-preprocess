@@ -1,0 +1,14 @@
+[package]
+name = "shim-sql-preprocess"
+version = "0.1.0"
+edition = "2021"
+description = "Parser-based SQL preprocessor for DataFission shim bridges. Reads a BridgePlan and rewrites operator + cast expressions in user SQL so loadable-extension targets (SQLite, DuckDB) can dispatch to shim-registered function names. Replaces work that loadable extensions architecturally cannot do (parser-level syntax)."
+license = "Apache-2.0"
+
+[dependencies]
+shim-bridge-codegen-core = { path = "../shim-bridge-codegen-core" }
+sqlparser = { version = "0.53", features = ["visitor"] }
+anyhow = "1"
+
+[dev-dependencies]
+rusqlite = { version = "0.32", features = ["bundled"] }
