@@ -57,8 +57,8 @@ use std::ops::ControlFlow;
 use anyhow::{anyhow, Result};
 use shim_bridge_codegen_core::BridgePlan;
 use sqlparser::ast::{
-    visit_expressions_mut, BinaryOperator, CastKind, DataType, Expr, Function, FunctionArg,
-    FunctionArgExpr, FunctionArgumentList, FunctionArguments, Ident, ObjectName, Statement,
+    visit_expressions_mut, BinaryOperator, DataType, Expr, Function, FunctionArg, FunctionArgExpr,
+    FunctionArgumentList, FunctionArguments, Ident, ObjectName, Statement,
 };
 use sqlparser::dialect::Dialect;
 use sqlparser::parser::Parser;
