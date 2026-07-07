@@ -4,8 +4,8 @@ Parser-based SQL preprocessor for DataFission shim bridges.
 
 ## Why this exists
 
-[`sqlink-shim-codegen`](https://github.com/zacharywhitley/sqlink-shim-codegen)
-and [`ducklink-shim-codegen`](https://github.com/zacharywhitley/ducklink-shim-codegen)
+[`sqlink-shim-codegen`](https://github.com/tegmentum/sqlink-shim-codegen)
+and [`ducklink-shim-codegen`](https://github.com/tegmentum/ducklink-shim-codegen)
 generate working loadable extensions for SQLite and DuckDB, but
 a loadable extension can't intervene before its target's parser
 sees the SQL. Operators like `g1 && g2`, `g1 <-> g2`, and
@@ -20,7 +20,7 @@ extension concern. This crate is the proper home.
 ## What it does
 
 Given a `BridgePlan` (from
-[`shim-bridge-codegen-core`](https://github.com/zacharywhitley/shim-bridge-codegen-core)),
+[`shim-bridge-codegen-core`](https://github.com/tegmentum/shim-bridge-codegen-core)),
 parses user SQL via `sqlparser-rs`, walks the AST, and
 rewrites:
 
